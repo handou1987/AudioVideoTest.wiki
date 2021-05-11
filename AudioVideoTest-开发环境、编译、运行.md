@@ -6,7 +6,7 @@
     Desktop Qt 5.9.0 MinGW 32bit
 
 **运行:<br>**
->     需要将依赖文件拷贝到可执行目录,以debug为例：<br>
+> 需要将依赖文件拷贝到可执行目录,以debug为例：<br>
 > 1. 通过windeployqt命令拷贝QT的依赖项。<br>
 > 2. 通过output\win32\copydepends_debug.bat拷贝ffmpeg和opencv的依赖项:<br>
 >   AudioVideoTest\third\ffmpeg\20200424-a501947-win32-shared\bin、 <br>
