@@ -1,11 +1,11 @@
-开发环境:<br>
+**开发环境:<br>**
     Win10 <br>
     Qt 5.9.0(Qt Creator 4.3.1)
 
-编译:<br>
+**编译:<br>**
     Desktop Qt 5.9.0 MinGW 32bit
 
-运行:<br>
+**运行:<br>**
     需要将依赖文件拷贝到可执行目录,以debug为例：<br>
 1. 通过windeployqt命令拷贝QT的依赖项。<br>
 2. 通过output\win32\copydepends_debug.bat拷贝ffmpeg和opencv的依赖项:<br>
