@@ -3,8 +3,8 @@
    https://git.ffmpeg.org/ffmpeg.git
 
 2.安装Intel Media SDK
-
+   因为要使用qsv支持intel的硬编码，所以需要安装Intel Media SDK.
+   如果从官网下载SDK需要有相应的账号。   
    https://software.intel.com/content/www/us/en/develop/tools/media-sdk/choose-download/client.html
-   这个下载之前需要注册。
 
    
